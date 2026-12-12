@@ -1,0 +1,11 @@
+{
+  "name": "@taxwith/classifier",
+  "version": "0.1.0",
+  "description": "Deterministic tax complexity, audit-trigger, and out-of-scope guardrail classifier",
+  "type": "module",
+  "dependencies": {
+    "@taxir/core": "^2026.0.0-alpha.0",
+    "@taxir/calc": "^2026.0.0-alpha.0",
+    "@taxir/lint": "^2026.0.0-alpha.0"
+  }
+}

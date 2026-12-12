@@ -1,0 +1,11 @@
+{
+  "name": "@taxwith/review-packet",
+  "version": "0.1.0",
+  "description": "Client-side Circular 230 EA Review Packet schema and source-provenance bundler",
+  "type": "module",
+  "dependencies": {
+    "@taxir/core": "^2026.0.0-alpha.0",
+    "@taxir/calc": "^2026.0.0-alpha.0",
+    "@taxir/lint": "^2026.0.0-alpha.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@taxwith/mcp-client",
+  "version": "0.1.0",
+  "description": "Configurable, auditable MCP client defaulting to FileWith.ai",
+  "type": "module",
+  "dependencies": {
+    "@taxir/core": "^2026.0.0-alpha.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@taxwith/skill-prompts",
+  "version": "0.1.0",
+  "description": "Open-source ChatGPT, Claude, and Muse tax preparation skill manifests and extraction templates",
+  "type": "module"
+}
