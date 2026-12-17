@@ -9,9 +9,9 @@
 
 - `packages/skill-prompts` — ChatGPT, Claude, and Muse skill manifests & document extraction templates targeting `@taxir/core`
 - `packages/classifier` — Deterministic complexity/risk classifier & out-of-scope guardrails (FBAR, `Form 1040-NR`, dual-status)
-- `packages/review-packet` — Client-side EA Review Packet schema & source-provenance bundler
-- `packages/mcp-client` — Auditable MCP client configuration (defaults to `FileWith.ai`)
-- `apps/web` — Optional marketing/docs landing page for `taxwith.si`
+- `packages/review-packet` — Client-side zero-PII `TaxIR` + RFC 6901 provenance draft seed bundler for portable export or EA handoff
+- `packages/mcp-client` — Auditable MCP client configuration (defaults to `FileWith.ai`; users may also export drafts to any third-party filing app)
+- `apps/web` — Reserved / deferred post-V1 *(V1 runs strictly inside AI agent apps—ChatGPT, Claude, Muse—with no `taxwith.si` consumer web app)*
 
 ## Local `@taxir/*` Development
 
